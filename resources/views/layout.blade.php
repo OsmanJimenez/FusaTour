@@ -53,6 +53,13 @@
     @yield('content')
     <!--  CONTENT - END -->
 
+    <!-- FOOTER CREDIT - START -->
+    <footer class="fusatour-copyright" style="text-align: center; padding: 16px 12px 76px; font-size: 0.82rem; opacity: 0.8;">
+        © {{ date('Y') }} FusaTour · Desarrollado por
+        <a href="https://osmanjimenez.dev" target="_blank" rel="noopener noreferrer" style="font-weight: 600; text-decoration: underline;">Osman Jiménez</a>
+    </footer>
+    <!-- FOOTER CREDIT - END -->
+
     <!-- BUTTONUP - START -->
     <div class="backtotop">
         <button class="btn-floating btn primary-bg">
