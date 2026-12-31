@@ -1,0 +1,16 @@
+# FusaTour PWA (v1)
+
+> Proyecto académico original para difundir el patrimonio turístico, cultural y natural de Fusagasugá, Cundinamarca, mediante una aplicación web progresiva y recorridos panorámicos de 360°.
+
+Esta es la versión histórica construida con Laravel 7, PHP, MySQL, A-Frame, JavaScript, Materialize y Vue 2. Incluye escenas de realidad virtual, fichas de destinos y categorías, escáner QR, modo oscuro y un gestor de contenidos para administrar destinos y escenas. Es distinta de la implementación estática posterior. Sus dependencias, APK históricos y documentación describen el proyecto original, no una distribución actual ni una recomendación de instalación.
+
+## Proyecto original
+
+- [README histórico](https://github.com/OsmanJimenez/FusaTour/blob/master/README.md): objetivos académicos, arquitectura, funcionalidades, demostraciones y documentación.
+- [Repositorio FusaTour v1](https://github.com/OsmanJimenez/FusaTour): código fuente de la implementación Laravel/A-Frame.
+- [Licencia MIT](https://github.com/OsmanJimenez/FusaTour/blob/master/LICENSE): licencia del repositorio.
+
+## Versión actual del producto
+
+- [FusaTour 2.0](https://fusatour.osmanjimenez.dev/): guía turística moderna desplegada, con catálogo y panorámicas interactivas.
+- [Repositorio FusaTour 2.0](https://github.com/OsmanJimenez/FusaTour_2.0): implementación Angular estática, proyecto independiente del presente repositorio.
